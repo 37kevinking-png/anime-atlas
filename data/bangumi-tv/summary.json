@@ -3,19 +3,19 @@
     1917,
     2026
   ],
-  "tv_in_range": 8561,
-  "quarter_ready": 8561,
-  "manual_review": 633,
+  "tv_in_range": 8571,
+  "quarter_ready": 8571,
+  "manual_review": 627,
   "manual_review_reason_counts": {
-    "missing_year_or_date": 633
+    "missing_year_or_date": 627
   },
-  "non_japanese_excluded": 5274,
-  "country_unknown_admitted": 2253,
+  "non_japanese_excluded": 5304,
+  "country_unknown_admitted": 2256,
   "season_counts": {
-    "1": 1349,
-    "10": 1847,
+    "1": 1350,
+    "10": 1850,
     "4": 1950,
-    "7": 1275
+    "7": 1276
   },
   "year_counts": {
     "1958": 1,
@@ -74,7 +74,7 @@
     "2012": 220,
     "2013": 269,
     "2014": 317,
-    "2015": 317,
+    "2015": 318,
     "2016": 412,
     "2017": 412,
     "2018": 412,
@@ -83,24 +83,24 @@
     "2021": 418,
     "2022": 399,
     "2023": 438,
-    "2024": 405,
+    "2024": 406,
     "2025": 393,
-    "2026": 389
+    "2026": 397
   },
   "top_platform_counts": {
-    "1": 9773,
-    "3": 6611,
-    "": 5721,
-    "5": 4763,
-    "2": 4222,
-    "2006": 175
+    "1": 9806,
+    "3": 6708,
+    "": 5725,
+    "5": 4783,
+    "2": 4233,
+    "2006": 176
   },
   "nsfw_included": false,
   "archive": {
-    "name": "dump-2026-11-10.210405Z.zip",
-    "created_at": "2026-11-10T21:04:06Z",
+    "name": "dump-2026-11-24.210413Z.zip",
+    "created_at": "2026-11-24T21:04:13Z",
     "source": "https://github.com/bangumi/Archive",
-    "subject_file": ".cache/bangumi-archive/dump-2026-11-10.210405Z.subject.jsonlines",
-    "relations_file": ".cache/bangumi-archive/dump-2026-11-10.210405Z.subject-relations.jsonlines"
+    "subject_file": ".cache/bangumi-archive/dump-2026-11-24.210413Z.subject.jsonlines",
+    "relations_file": ".cache/bangumi-archive/dump-2026-11-24.210413Z.subject-relations.jsonlines"
   }
 }

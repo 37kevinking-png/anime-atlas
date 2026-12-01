@@ -120,6 +120,14 @@
     "source": "https://bgm.tv/subject/138699"
   },
   {
+    "id": "bgm-728630",
+    "title": "BanG Dream! YUME∞MITA 新作动画",
+    "originalTitle": "バンドリ！ ゆめ∞みた 新作アニメーション",
+    "releaseDate": "",
+    "reason": "missing_year_or_date",
+    "source": "https://bgm.tv/subject/728630"
+  },
+  {
     "id": "bgm-646908",
     "title": "Banana Moon",
     "originalTitle": "Banana Moon",
@@ -254,6 +262,14 @@
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/711591"
+  },
+  {
+    "id": "bgm-728628",
+    "title": "Duel Masters LOST ～失楽の訣闘～",
+    "originalTitle": "Duel Masters LOST ～失楽の訣闘～",
+    "releaseDate": "",
+    "reason": "missing_year_or_date",
+    "source": "https://bgm.tv/subject/728628"
   },
   {
     "id": "bgm-700581",
@@ -552,6 +568,14 @@
     "source": "https://bgm.tv/subject/284655"
   },
   {
+    "id": "bgm-720204",
+    "title": "Re：从零开始的异世界生活 第五季",
+    "originalTitle": "Re:ゼロから始める異世界生活 5th season",
+    "releaseDate": "",
+    "reason": "missing_year_or_date",
+    "source": "https://bgm.tv/subject/720204"
+  },
+  {
     "id": "bgm-669454",
     "title": "SCP:GALLIONIC",
     "originalTitle": "SCP:GALLIONIC",
@@ -800,14 +824,6 @@
     "source": "https://bgm.tv/subject/502440"
   },
   {
-    "id": "bgm-704706",
-    "title": "おはスタ第五学園",
-    "originalTitle": "おはスタ第五学園",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/704706"
-  },
-  {
     "id": "bgm-515087",
     "title": "おぼっちゃまくん REBORN",
     "originalTitle": "おぼっちゃまくん REBORN",
@@ -856,12 +872,12 @@
     "source": "https://bgm.tv/subject/716831"
   },
   {
-    "id": "bgm-664276",
-    "title": "じょせまる",
-    "originalTitle": "じょせまる",
+    "id": "bgm-734047",
+    "title": "ざまぁみろ、屑",
+    "originalTitle": "ざまぁみろ、屑",
     "releaseDate": "",
     "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/664276"
+    "source": "https://bgm.tv/subject/734047"
   },
   {
     "id": "bgm-319952",
@@ -870,6 +886,14 @@
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/319952"
+  },
+  {
+    "id": "bgm-732192",
+    "title": "その者。のちに…",
+    "originalTitle": "その者。のちに…",
+    "releaseDate": "",
+    "reason": "missing_year_or_date",
+    "source": "https://bgm.tv/subject/732192"
   },
   {
     "id": "bgm-592994",
@@ -974,14 +998,6 @@
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/672301"
-  },
-  {
-    "id": "bgm-475065",
-    "title": "わんぱく！刀剣乱舞",
-    "originalTitle": "わんぱく！刀剣乱舞",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/475065"
   },
   {
     "id": "bgm-311189",
@@ -1512,14 +1528,6 @@
     "source": "https://bgm.tv/subject/667062"
   },
   {
-    "id": "bgm-617493",
-    "title": "你是地雷吗？地原同学",
-    "originalTitle": "地雷なんですか？地原さん",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/617493"
-  },
-  {
     "id": "bgm-653624",
     "title": "你，不变成狸猫吗？",
     "originalTitle": "お前、タヌキにならねーか？",
@@ -2048,12 +2056,12 @@
     "source": "https://bgm.tv/subject/638290"
   },
   {
-    "id": "bgm-478555",
-    "title": "在遍地都是丧尸的世界里唯独我不被袭击",
-    "originalTitle": "ゾンビのあふれた世界で俺だけが襲われない",
+    "id": "bgm-727596",
+    "title": "地元のいじめっ子達に仕返ししようとしたら、別の戦いが始まった。",
+    "originalTitle": "地元のいじめっ子達に仕返ししようとしたら、別の戦いが始まった。",
     "releaseDate": "",
     "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/478555"
+    "source": "https://bgm.tv/subject/727596"
   },
   {
     "id": "bgm-661734",
@@ -2102,14 +2110,6 @@
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/293694"
-  },
-  {
-    "id": "bgm-616760",
-    "title": "坂本日常 第二季",
-    "originalTitle": "SAKAMOTO DAYS 第2期",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/616760"
   },
   {
     "id": "bgm-607035",
@@ -2592,22 +2592,6 @@
     "source": "https://bgm.tv/subject/353629"
   },
   {
-    "id": "bgm-523074",
-    "title": "异世界玩家 ー用HP1进行最强最快的迷宫攻略ー",
-    "originalTitle": "異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/523074"
-  },
-  {
-    "id": "bgm-635060",
-    "title": "异世界转生骚动记",
-    "originalTitle": "異世界転生騒動記",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/635060"
-  },
-  {
     "id": "bgm-639943",
     "title": "异世界魔王与召唤少女的奴隶魔术ULT",
     "originalTitle": "異世界魔王と召喚少女の奴隷魔術ULT",
@@ -2622,6 +2606,14 @@
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/655791"
+  },
+  {
+    "id": "bgm-719834",
+    "title": "当铺千金的珠宝盒",
+    "originalTitle": "七つ屋 志のぶの宝石匣",
+    "releaseDate": "",
+    "reason": "missing_year_or_date",
+    "source": "https://bgm.tv/subject/719834"
   },
   {
     "id": "bgm-141164",
@@ -2734,14 +2726,6 @@
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/561470"
-  },
-  {
-    "id": "bgm-625669",
-    "title": "悠久愚者阿兹利的贤者之道",
-    "originalTitle": "悠久の愚者アズリーの、賢者のすゝめ",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/625669"
   },
   {
     "id": "bgm-668358",
@@ -2976,28 +2960,12 @@
     "source": "https://bgm.tv/subject/191225"
   },
   {
-    "id": "bgm-702455",
-    "title": "新美味大挑战",
-    "originalTitle": "新 美味しんぼ",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/702455"
-  },
-  {
     "id": "bgm-579547",
     "title": "无所事事北极熊",
     "originalTitle": "ホッキョクグマすっごくひま",
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/579547"
-  },
-  {
-    "id": "bgm-663439",
-    "title": "无敌少侠 第五季",
-    "originalTitle": "Invincible Season 5",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/663439"
   },
   {
     "id": "bgm-663440",
@@ -3306,7 +3274,7 @@
   {
     "id": "bgm-516788",
     "title": "梦想成为魔法少女 第二季",
-    "originalTitle": "魔法少女にあこがれて 第2期",
+    "originalTitle": "魔法少女にあこがれて2",
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/516788"
@@ -3346,7 +3314,7 @@
   {
     "id": "bgm-663369",
     "title": "欢迎来到实力至上主义的教室 第五季",
-    "originalTitle": "ようこそ実力至上主義の教室へ 5th Season",
+    "originalTitle": "ようこそ実力至上主義の教室へ 5th Season 2年生編2学期＜前半＞",
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/663369"
@@ -3390,14 +3358,6 @@
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/173318"
-  },
-  {
-    "id": "bgm-576533",
-    "title": "残月下的梅赛德斯～转生成吸血鬼贵族却面临被抛弃的命运，所以我要制霸地下城～",
-    "originalTitle": "欠けた月のメルセデス～吸血鬼の貴族に転生したけど捨てられそうなのでダンジョンを制覇する～",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/576533"
   },
   {
     "id": "bgm-225329",
@@ -3640,14 +3600,6 @@
     "source": "https://bgm.tv/subject/312250"
   },
   {
-    "id": "bgm-496391",
-    "title": "物理魔法使马修 三魔对争神觉者最终试验篇",
-    "originalTitle": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/496391"
-  },
-  {
     "id": "bgm-567936",
     "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
     "originalTitle": "〈物語〉シリーズ オフ&モンスターシーズン：業物語 かれんオウガ",
@@ -3704,6 +3656,14 @@
     "source": "https://bgm.tv/subject/583629"
   },
   {
+    "id": "bgm-729962",
+    "title": "现在多闻君是哪一面!? 第二季",
+    "originalTitle": "多聞くん今どっち！？第2期",
+    "releaseDate": "",
+    "reason": "missing_year_or_date",
+    "source": "https://bgm.tv/subject/729962"
+  },
+  {
     "id": "bgm-470217",
     "title": "理想的小白脸生活",
     "originalTitle": "理想のヒモ生活",
@@ -3742,6 +3702,14 @@
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/707750"
+  },
+  {
+    "id": "bgm-720033",
+    "title": "異世界道楽に飽きたら",
+    "originalTitle": "異世界道楽に飽きたら",
+    "releaseDate": "",
+    "reason": "missing_year_or_date",
+    "source": "https://bgm.tv/subject/720033"
   },
   {
     "id": "bgm-590394",
@@ -3904,14 +3872,6 @@
     "source": "https://bgm.tv/subject/666046"
   },
   {
-    "id": "bgm-642052",
-    "title": "笔、手铐和事实婚",
-    "originalTitle": "ペンと手錠と事実婚",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/642052"
-  },
-  {
     "id": "bgm-444278",
     "title": "第九特区",
     "originalTitle": "第九特区",
@@ -3976,6 +3936,14 @@
     "source": "https://bgm.tv/subject/709715"
   },
   {
+    "id": "bgm-724223",
+    "title": "継母だけど娘が可愛すぎる",
+    "originalTitle": "継母だけど娘が可愛すぎる",
+    "releaseDate": "",
+    "reason": "missing_year_or_date",
+    "source": "https://bgm.tv/subject/724223"
+  },
+  {
     "id": "bgm-313465",
     "title": "红色帽子",
     "originalTitle": "赤い帽子",
@@ -4016,14 +3984,6 @@
     "source": "https://bgm.tv/subject/163440"
   },
   {
-    "id": "bgm-579425",
-    "title": "结界师的一轮华",
-    "originalTitle": "結界師の一輪華",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/579425"
-  },
-  {
     "id": "bgm-343159",
     "title": "绝地求生",
     "originalTitle": "PLAYERUNKNOWN'S BATTLEGROUNDS",
@@ -4032,12 +3992,12 @@
     "source": "https://bgm.tv/subject/343159"
   },
   {
-    "id": "bgm-584910",
-    "title": "继承风之人",
-    "originalTitle": "風を継ぐもの",
+    "id": "bgm-641484",
+    "title": "绯弹的亚里亚 Corto",
+    "originalTitle": "緋弾のアリア Corto",
     "releaseDate": "",
     "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/584910"
+    "source": "https://bgm.tv/subject/641484"
   },
   {
     "id": "bgm-717930",
@@ -4168,14 +4128,6 @@
     "source": "https://bgm.tv/subject/633219"
   },
   {
-    "id": "bgm-662388",
-    "title": "落语朱音 第二季",
-    "originalTitle": "あかね噺 第2期",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/662388"
-  },
-  {
     "id": "bgm-638133",
     "title": "葬送的芙莉莲 第三季 黄金乡篇",
     "originalTitle": "葬送のフリーレン 第3期【黄金郷編】",
@@ -4262,14 +4214,6 @@
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/710491"
-  },
-  {
-    "id": "bgm-619614",
-    "title": "被吊销冒险者执照的大叔，与爱女一起歌颂悠闲人生",
-    "originalTitle": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/619614"
   },
   {
     "id": "bgm-637972",
@@ -4472,14 +4416,6 @@
     "source": "https://bgm.tv/subject/631467"
   },
   {
-    "id": "bgm-609035",
-    "title": "转生精灵精通魔法后踏上旅程，因为长寿而成为活生生的传说",
-    "originalTitle": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/609035"
-  },
-  {
     "id": "bgm-93650",
     "title": "轻柔料理",
     "originalTitle": "コックのふわり",
@@ -4530,7 +4466,7 @@
   {
     "id": "bgm-662395",
     "title": "迦楠大人的白给是恶魔级 第二季",
-    "originalTitle": "カナン様はあくまでチョロい 第2期",
+    "originalTitle": "カナン様はあくまでチョロい 2 EASY",
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/662395"
@@ -4648,6 +4584,14 @@
     "source": "https://bgm.tv/subject/575996"
   },
   {
+    "id": "bgm-720695",
+    "title": "钻石的功罪",
+    "originalTitle": "ダイヤモンドの功罪",
+    "releaseDate": "",
+    "reason": "missing_year_or_date",
+    "source": "https://bgm.tv/subject/720695"
+  },
+  {
     "id": "bgm-226541",
     "title": "铁臂阿童木 新作",
     "originalTitle": "鉄腕アトム 新作TVアニメ",
@@ -4744,14 +4688,6 @@
     "source": "https://bgm.tv/subject/529682"
   },
   {
-    "id": "bgm-538632",
-    "title": "降世神通：七个避风港 第二季",
-    "originalTitle": "Avatar: Seven Havens Season 2",
-    "releaseDate": "",
-    "reason": "missing_year_or_date",
-    "source": "https://bgm.tv/subject/538632"
-  },
-  {
     "id": "bgm-585586",
     "title": "隧道漫步",
     "originalTitle": "隧道漫步",
@@ -4806,6 +4742,22 @@
     "releaseDate": "",
     "reason": "missing_year_or_date",
     "source": "https://bgm.tv/subject/3861"
+  },
+  {
+    "id": "bgm-731754",
+    "title": "靠死亡游戏混饭吃。 续篇",
+    "originalTitle": "死亡遊戯で飯を食う。 続編",
+    "releaseDate": "",
+    "reason": "missing_year_or_date",
+    "source": "https://bgm.tv/subject/731754"
+  },
+  {
+    "id": "bgm-584910",
+    "title": "风之继承者",
+    "originalTitle": "風を継ぐもの",
+    "releaseDate": "",
+    "reason": "missing_year_or_date",
+    "source": "https://bgm.tv/subject/584910"
   },
   {
     "id": "bgm-538158",
