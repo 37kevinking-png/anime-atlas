@@ -1,34 +1,34 @@
 {
-  "input_records": 13188,
-  "records": 12776,
+  "input_records": 13222,
+  "records": 12808,
   "type_counts": {
-    "movie": 390,
+    "movie": 385,
     "other": 2487,
-    "theatrical": 1712,
-    "tv": 6378,
-    "web": 1809
+    "theatrical": 1714,
+    "tv": 6388,
+    "web": 1834
   },
   "classification_reason_counts": {
     "disc_bonus": 1,
-    "ova": 2228,
-    "standalone_movie": 33,
-    "summary": 219,
-    "tag_franchise_theatrical": 85,
+    "ova": 2226,
+    "standalone_movie": 29,
+    "summary": 221,
+    "tag_franchise_theatrical": 83,
     "tag_movie": 62,
-    "tag_original_movie": 295,
-    "tag_theatrical": 1606,
-    "tag_tv": 6256,
-    "tv": 122,
+    "tag_original_movie": 294,
+    "tag_theatrical": 1610,
+    "tag_tv": 6264,
+    "tv": 124,
     "tv_franchise": 15,
     "tv_title_basis": 6,
     "venue_special": 39,
-    "web": 1809
+    "web": 1834
   },
   "score_vote_threshold": 30,
   "ranking_vote_threshold": 100,
-  "scores_visible": 7644,
-  "scores_hidden_for_small_sample": 5132,
+  "scores_visible": 7659,
+  "scores_hidden_for_small_sample": 5149,
   "manual_classification_review": 0,
   "automatic_classification_fallbacks": 22,
-  "explicit_foreign_country_exclusions": 412
+  "explicit_foreign_country_exclusions": 414
 }
